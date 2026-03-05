@@ -1,0 +1,7 @@
+{"type":"session","version":3,"id":"test-opus2","timestamp":"2026-03-04T14:09:37.075Z","cwd":"/Users/a11080298/.openclaw/workspace"}
+{"type":"model_change","id":"ffd4d2d5","parentId":null,"timestamp":"2026-03-04T14:09:37.077Z","provider":"anthropic","modelId":"claude-opus-4-6"}
+{"type":"thinking_level_change","id":"4b6a53c6","parentId":"ffd4d2d5","timestamp":"2026-03-04T14:09:37.078Z","thinkingLevel":"medium"}
+{"type":"custom","customType":"model-snapshot","data":{"timestamp":1772633377080,"provider":"anthropic","modelApi":"anthropic-messages","modelId":"claude-opus-4-6"},"id":"0ff834cf","parentId":"4b6a53c6","timestamp":"2026-03-04T14:09:37.080Z"}
+{"type":"message","id":"60f04ea7","parentId":"0ff834cf","timestamp":"2026-03-04T14:09:37.085Z","message":{"role":"user","content":[{"type":"text","text":"[Wed 2026-03-04 22:09 GMT+8] Hello, please reply briefly"}],"timestamp":1772633377082}}
+{"type":"message","id":"45ff0bc5","parentId":"60f04ea7","timestamp":"2026-03-04T14:09:42.811Z","message":{"role":"assistant","content":[{"type":"text","text":"你好！有什么可以帮你的吗？"}],"api":"anthropic-messages","provider":"anthropic","model":"claude-opus-4-6","usage":{"input":3,"output":11,"cacheRead":0,"cacheWrite":8127,"totalTokens":8141,"cost":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"total":0}},"stopReason":"stop","timestamp":1772633377084}}
+{"type":"custom","customType":"openclaw.cache-ttl","data":{"timestamp":1772633382819,"provider":"anthropic","modelId":"claude-opus-4-6"},"id":"e8027161","parentId":"45ff0bc5","timestamp":"2026-03-04T14:09:42.819Z"}

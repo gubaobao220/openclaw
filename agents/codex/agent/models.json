@@ -1,0 +1,51 @@
+{
+  "providers": {
+    "openai": {
+      "baseUrl": "https://api.deepseek.com",
+      "models": [
+        {
+          "id": "deepseek-chat",
+          "name": "deepseek-chat",
+          "api": "openai-completions",
+          "contextWindow": 64000,
+          "maxTokens": 8192,
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ],
+      "apiKey": "sk-5e83b33cf04246c199e1d4f5a2d628b5"
+    },
+    "codex": {
+      "baseUrl": "https://www.right.codes/codex/v1",
+      "auth": "api-key",
+      "models": [
+        {
+          "id": "gpt-5.1-codex",
+          "name": "gpt-5.1-codex",
+          "api": "openai-completions",
+          "contextWindow": 128000,
+          "maxTokens": 8192,
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ],
+      "apiKey": "sk-264d97abb2054a86ad021acfe86b188f"
+    }
+  }
+}

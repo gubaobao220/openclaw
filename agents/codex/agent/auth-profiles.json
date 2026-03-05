@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "profiles": {
+    "openai:default": {
+      "type": "api_key",
+      "provider": "openai",
+      "key": "sk-5e83b33cf04246c199e1d4f5a2d628b5"
+    },
+    "codex:default": {
+      "type": "api_key",
+      "provider": "codex",
+      "key": "sk-264d97abb2054a86ad021acfe86b188f"
+    }
+  },
+  "lastGood": {
+    "openai": "openai:default"
+  },
+  "usageStats": {
+    "openai:default": {
+      "errorCount": 0,
+      "lastUsed": 1772632428984
+    },
+    "anthropic:default": {
+      "errorCount": 4,
+      "failureCounts": {
+        "auth": 4
+      },
+      "lastFailureAt": 1772622142204,
+      "cooldownUntil": 1772625742204
+    },
+    "codex:default": {
+      "errorCount": 0,
+      "lastUsed": 1772632485798
+    }
+  }
+}

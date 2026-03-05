@@ -1,0 +1,6 @@
+{"type":"session","version":3,"id":"test2","timestamp":"2026-03-04T13:35:23.135Z","cwd":"/Users/a11080298/.openclaw/workspace"}
+{"type":"model_change","id":"bc1fc4ac","parentId":null,"timestamp":"2026-03-04T13:35:23.137Z","provider":"openai","modelId":"gpt-5.1-codex"}
+{"type":"thinking_level_change","id":"ee4fe410","parentId":"bc1fc4ac","timestamp":"2026-03-04T13:35:23.138Z","thinkingLevel":"low"}
+{"type":"custom","customType":"model-snapshot","data":{"timestamp":1772631323139,"provider":"openai","modelApi":"openai-responses","modelId":"gpt-5.1-codex"},"id":"5b7fb842","parentId":"ee4fe410","timestamp":"2026-03-04T13:35:23.139Z"}
+{"type":"message","id":"73849266","parentId":"5b7fb842","timestamp":"2026-03-04T13:35:23.143Z","message":{"role":"user","content":[{"type":"text","text":"hi"}],"timestamp":1772631323141}}
+{"type":"message","id":"e1451db1","parentId":"73849266","timestamp":"2026-03-04T13:35:55.979Z","message":{"role":"assistant","content":[],"api":"openai-responses","provider":"openai","model":"gpt-5.1-codex","usage":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"totalTokens":0,"cost":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"total":0}},"stopReason":"error","timestamp":1772631323143,"errorMessage":"Request timed out."}}

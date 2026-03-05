@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "profiles": {
+    "openai:default": {
+      "type": "api_key",
+      "provider": "openai",
+      "key": "sk-Q9fRR3rGmAeqWhifB"
+    }
+  },
+  "usageStats": {
+    "openai:default": {
+      "errorCount": 0,
+      "lastUsed": 1772630685900
+    },
+    "anthropic:default": {
+      "errorCount": 4,
+      "failureCounts": {
+        "auth": 4
+      },
+      "lastFailureAt": 1772622142204,
+      "cooldownUntil": 1772625742204
+    }
+  }
+}
